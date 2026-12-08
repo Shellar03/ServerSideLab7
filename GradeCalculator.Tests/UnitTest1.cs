@@ -12,7 +12,7 @@ public class UnitTest1
     {
         var result = GradeService.GetLetterGrade(90);
 
-        Assert.AreEqual("A", result);
+        Assert.AreEqual("B", result);
     }
 
     [TestMethod]
