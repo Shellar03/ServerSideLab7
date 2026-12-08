@@ -1,0 +1,12 @@
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\bin\Debug\net11.0\GradeCalculator.deps.json
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\bin\Debug\net11.0\GradeCalculator.dll
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\bin\Debug\net11.0\GradeCalculator.pdb
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCalculator.AssemblyInfoInputs.cache
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCalculator.AssemblyInfo.cs
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCalculator.csproj.CoreCompileInputs.cache
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCalculator.dll
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\refint\GradeCalculator.dll
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCalculator.pdb
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\ref\GradeCalculator.dll
+C:\Users\auggi\Desktop\Fall 2026\Server Side\Lab7\GradeCalculator\obj\Debug\net11.0\GradeCal.CC054C6B.Up2Date
